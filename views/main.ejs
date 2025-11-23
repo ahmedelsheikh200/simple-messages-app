@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1><%= title %></h1>
+
+    <% if (messages.length > 0) { %>
+        <% messages.forEach(msg => { %>
+            <div class="message-card">
+                <p><strong><%= msg.user %></strong></p>
+                <p><%= msg.date %></p>
+                <p><%= msg.message %></p>
+            </div>
+        <% }) %>
+    <% } else { %>
+        <p>No messages yet.</p>
+    <% } %>
+
+    <!-- يظهر دائمًا -->
+    <a class="btn" href="/new">+ New Message</a>
+
+</div>
+
+</body>
+</html>

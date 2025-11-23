@@ -1,0 +1,108 @@
+/* Reset & basic styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+/* Container */
+.container {
+    width: 600px;
+    max-width: 95%;
+    text-align: center;
+}
+
+/* Page title */
+h1 {
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #333;
+}
+
+/* Messages list */
+.messages {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Individual message card */
+.message-card {
+    background: #f9f9ff; /* light highlight color */
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: left;
+    border-left: 4px solid #0077cc; /* subtle colored border for emphasis */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.message-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+
+.message-card .user {
+    font-weight: bold;
+    font-size: 18px;
+    color: #0077cc;
+    margin-bottom: 5px;
+}
+
+.message-card .date {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.message-card .text {
+    font-size: 16px;
+    color: #1a1a1a; /* slightly darker than before */
+    background-color: #f0f8ff; /* very light blue background */
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+/* Empty messages */
+.empty {
+    font-size: 18px;
+    color: #666;
+    margin: 40px 0;
+}
+
+/* New Message button */
+.btn {
+    display: inline-block;
+    text-align: center;
+    margin: 25px auto;
+    background: #0077cc;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    width: 200px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #005fa3;
+}
+
+/* Center the empty message and button together */
+.no-messages {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    gap: 20px;
+}
